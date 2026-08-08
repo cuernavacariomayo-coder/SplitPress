@@ -1,0 +1,294 @@
+/* SplitPress Premium UI Style */
+:root {
+    --sp-dark: #0a1128;
+    --sp-navy: #001f54;
+    --sp-blue: #034078;
+    --sp-cyan: #00f0ff;
+    --sp-white: #ffffff;
+    --sp-light-bg: rgba(255, 255, 255, 0.05);
+    --sp-border: rgba(255, 255, 255, 0.1);
+}
+
+.splitpress-wrap {
+    background: var(--sp-dark);
+    color: var(--sp-white);
+    padding: 30px;
+    border-radius: 16px;
+    max-width: 1200px;
+    margin: 30px auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    border: 1px solid var(--sp-border);
+}
+
+.splitpress-header {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--sp-border);
+    padding-bottom: 30px;
+}
+
+.splitpress-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin: 0;
+    color: var(--sp-white);
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
+}
+
+.splitpress-title span {
+    color: var(--sp-cyan);
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.3);
+}
+
+.splitpress-subtitle {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 10px;
+}
+
+.splitpress-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+@media (max-width: 768px) {
+    .splitpress-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.splitpress-card {
+    background: var(--sp-navy);
+    border: 1px solid var(--sp-border);
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.splitpress-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(0, 240, 255, 0.3);
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: var(--sp-white);
+}
+
+.card-desc {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Settings block */
+.splitpress-settings {
+    background: var(--sp-light-bg);
+    border: 1px solid var(--sp-border);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.splitpress-settings label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.splitpress-settings .input-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.splitpress-settings input[type="number"] {
+    background: var(--sp-dark);
+    border: 1px solid var(--sp-border);
+    color: var(--sp-white);
+    padding: 8px 12px;
+    border-radius: 4px;
+    width: 100px;
+    font-size: 1rem;
+    font-weight: bold;
+    outline: none;
+}
+
+.splitpress-settings input[type="number"]:focus {
+    border-color: var(--sp-cyan);
+}
+
+.splitpress-settings small {
+    display: block;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
+
+/* Actions list */
+.splitpress-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: auto;
+}
+
+.splitpress-actions .button-hero {
+    padding: 15px 20px !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+    height: auto !important;
+    border-radius: 6px !important;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+}
+
+#btn-export-db {
+    background: var(--sp-blue) !important;
+    border: 1px solid var(--sp-blue) !important;
+    color: var(--sp-white) !important;
+}
+
+#btn-export-db:hover:not(:disabled) {
+    background: #00509d !important;
+    border-color: #00509d !important;
+}
+
+#btn-export-media {
+    background: transparent !important;
+    border: 2px solid var(--sp-cyan) !important;
+    color: var(--sp-cyan) !important;
+}
+
+#btn-export-media:hover:not(:disabled) {
+    background: rgba(0, 240, 255, 0.1) !important;
+}
+
+.splitpress-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Progress bar styling */
+.splitpress-progress-box {
+    margin-top: 30px;
+    background: var(--sp-light-bg);
+    border: 1px solid var(--sp-border);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.splitpress-progress-box h4 {
+    margin: 0 0 10px 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.progress-bar-bg {
+    background: var(--sp-dark);
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    border: 1px solid var(--sp-border);
+}
+
+.progress-bar-fill {
+    background: linear-gradient(90deg, var(--sp-blue), var(--sp-cyan));
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+#export-files-count {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.5);
+    margin: 0;
+}
+
+/* Download links list */
+.download-links-list {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.download-link-btn {
+    display: block;
+    background: rgba(0, 240, 255, 0.1);
+    border: 1px dashed var(--sp-cyan);
+    color: var(--sp-cyan) !important;
+    text-align: center;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.download-link-btn:hover {
+    background: rgba(0, 240, 255, 0.2);
+}
+
+/* Import Dropzone */
+.splitpress-dropzone {
+    border: 2px dashed rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    background: var(--sp-light-bg);
+    padding: 40px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-height: 250px;
+}
+
+.splitpress-dropzone:hover,
+.splitpress-dropzone.dragover {
+    border-color: var(--sp-cyan);
+    background: rgba(0, 240, 255, 0.05);
+}
+
+.dropzone-inner span.dashicons {
+    font-size: 48px;
+    width: 48px;
+    height: 48px;
+    color: rgba(255,255,255,0.3);
+    margin-bottom: 15px;
+    transition: color 0.3s;
+}
+
+.splitpress-dropzone:hover span.dashicons {
+    color: var(--sp-cyan);
+}
+
+.dropzone-inner h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.dropzone-inner p {
+    margin: 0;
+    color: rgba(255,255,255,0.4);
+    font-size: 0.9rem;
+}
